@@ -4,9 +4,11 @@
 
 스마트 시계나 마이크로컨트롤러 보드 같은 소형 기기용 한글 글꼴 도구입니다. TTF나 OTF 글꼴을 한글 11,172자와 영문·숫자가 모두 든 `.hgf` 파일 하나로 바꾸고, C 헤더 파일 하나로 화면에 그립니다.
 
-![기기 화면 예시](preview.png)
+[![같은 글을 mcufont(왼쪽)와 hangul-mcu-font(오른쪽)로 그린 화면](docs/compare.png)](https://loveblonde.github.io/hangul-mcu-font/?lang=ko)
 
-비슷한 획을 한 번만 저장해 용량을 줄입니다. 나눔고딕 24px은 545KB입니다. mcufont로는 한글만 담아도 1,700KB입니다.
+**[브라우저에서 비교해 보기](https://loveblonde.github.io/hangul-mcu-font/?lang=ko)**: 글자를 직접 입력해 두 결과를 나란히 볼 수 있습니다.
+
+비슷한 획을 한 번만 저장해 용량을 줄입니다. 나눔고딕 24px은 545KB입니다. 모든 점을 원본과 똑같이 저장하는 mcufont로는 약 1,390KB입니다.
 
 ## 사용법
 
@@ -46,3 +48,5 @@ if (hgf_open(&f, data, len) == 0)
 ## 라이선스
 
 [MIT](LICENSE)
+
+`docs/`의 글꼴 자료는 나눔고딕을 변환한 것이며 [SIL Open Font License](docs/OFL.txt)를 따릅니다.

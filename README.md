@@ -4,9 +4,11 @@
 
 Compact Hangul fonts for small devices such as smartwatches and microcontroller boards. The converter turns a TTF or OTF font into one `.hgf` file with all 11,172 Hangul syllables plus ASCII, and a single C header draws it.
 
-![Sample screen](preview.png)
+[![The same text drawn by mcufont (left) and hangul-mcu-font (right)](docs/compare.png)](https://loveblonde.github.io/hangul-mcu-font/)
 
-It stores similar strokes only once. Nanum Gothic at 24 px takes 545 KB, compared with 1,700 KB for the Hangul syllables alone in mcufont.
+**[Try it in your browser](https://loveblonde.github.io/hangul-mcu-font/)**: type your own text and compare the two side by side.
+
+It stores similar strokes only once. Nanum Gothic at 24 px takes 545 KB, compared with about 1,390 KB in mcufont, which keeps every pixel exact.
 
 ## Usage
 
@@ -46,3 +48,5 @@ Add `--c-array NAME` to write a C source file you can compile into firmware. Run
 ## License
 
 [MIT](LICENSE)
+
+The font data in `docs/` is derived from Nanum Gothic and is under the [SIL Open Font License](docs/OFL.txt).
