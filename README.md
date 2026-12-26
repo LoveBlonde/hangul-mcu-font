@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md)
 
-Compact Hangul fonts for small devices such as smartwatches and microcontroller boards. The converter turns a TTF or OTF font into one `.hgf` file with all 11,172 Hangul syllables plus ASCII, and a single C header draws it.
+Compact Korean (Hangul) bitmap fonts for embedded systems: smartwatches, microcontroller (MCU) boards and other small devices. The converter turns a TTF or OTF font into one `.hgf` file with all 11,172 Hangul syllables plus ASCII, and a single C header draws it.
 
 [![The same text drawn by mcufont (left) and hangul-mcu-font (right)](docs/compare.png)](https://loveblonde.github.io/hangul-mcu-font/)
 

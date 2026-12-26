@@ -54,6 +54,10 @@ html[lang=ko] .en,html[lang=en] .ko{display:none}
 const $ = i => document.getElementById(i);
 const ko = new URLSearchParams(location.search).get('lang') === 'ko';
 document.documentElement.lang = ko ? 'ko' : 'en';
+if (ko) {
+  document.title = '마이크로컨트롤러용 한글 비트맵 폰트: hangul-mcu-font 체험';
+  document.querySelector('[rel=canonical]').href += '?lang=ko';
+}
 const N = 240;
 // Reference glyphs as drawn by mcufont. kb is the size of the mcufont font itself, not of the preview file.
 const MC = {24: {kb: 1390, w: 24, h: 26}, 16: {kb: 860, w: 16, h: 17}}, H = {};

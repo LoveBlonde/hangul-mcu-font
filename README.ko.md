@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-스마트 시계나 마이크로컨트롤러 보드 같은 소형 기기용 한글 글꼴 도구입니다. TTF나 OTF 글꼴을 한글 11,172자와 영문·숫자가 모두 든 `.hgf` 파일 하나로 바꾸고, C 헤더 파일 하나로 화면에 그립니다.
+스마트 시계나 마이크로컨트롤러(MCU) 보드 같은 임베디드 소형 기기용 한글 비트맵 폰트(글꼴) 도구입니다. TTF나 OTF 글꼴을 한글 11,172자와 영문·숫자가 모두 든 `.hgf` 파일 하나로 바꾸고, C 헤더 파일 하나로 화면에 그립니다.
 
 [![같은 글을 mcufont(왼쪽)와 hangul-mcu-font(오른쪽)로 그린 화면](docs/compare.png)](https://loveblonde.github.io/hangul-mcu-font/?lang=ko)
 
