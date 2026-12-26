@@ -1,0 +1,48 @@
+# hangul-mcu-font
+
+[한국어](README.ko.md)
+
+Compact Hangul fonts for small devices such as smartwatches and microcontroller boards. The converter turns a TTF or OTF font into one `.hgf` file with all 11,172 Hangul syllables plus ASCII, and a single C header draws it.
+
+![Sample screen](preview.png)
+
+It stores similar strokes only once. Nanum Gothic at 24 px takes 545 KB, compared with 1,700 KB for the Hangul syllables alone in mcufont.
+
+## Usage
+
+Convert a font (24 is the size in pixels):
+
+```
+pip install -r requirements.txt
+python3 hgf.py NanumGothic.ttf 24 -o nanum24.hgf
+```
+
+Try it on a PC:
+
+```
+cc -O2 example.c -o example
+./example nanum24.hgf "배터리 80%" out.pgm
+```
+
+Draw text on a device:
+
+```c
+#include "hgf.h"
+
+hgf_font f;
+if (hgf_open(&f, data, len) == 0)
+    hgf_text(&f, "안녕하세요", screen, 240, 240, 10, 10);  /* screen: 240*240 bytes, 0..255 */
+```
+
+Add `--c-array NAME` to write a C source file you can compile into firmware. Run `python3 hgf.py -h` for all options.
+
+## Notes
+
+- Glyphs differ slightly from the original font. Use `--rms 0 --peak 0` to share only identical parts.
+- Each pixel size needs its own file.
+- Tested on a PC only, not yet on a real board.
+- Check the font's licence before you distribute a converted file.
+
+## License
+
+[MIT](LICENSE)
